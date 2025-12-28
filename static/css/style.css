@@ -1,0 +1,131 @@
+/* ================= GLOBAL STYLES ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #f6f9fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    background: linear-gradient(135deg, #dff4ff, #e9fff3);
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 1.2s ease-in;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    color: #004d4d;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #006666;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 1rem;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section h2 {
+    color: #005f5f;
+    margin-bottom: 15px;
+}
+
+.section p,
+.section li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.light {
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+/* ================= FEATURE CARDS ================= */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #e6f7ff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: 500;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* ================= RESULTS PLACEHOLDER ================= */
+.placeholder {
+    margin-top: 15px;
+    padding: 30px;
+    border: 2px dashed #cbd5e1;
+    background-color: #f1f5f9;
+    text-align: center;
+    border-radius: 6px;
+    color: #555;
+}
+
+/* ================= LIST STYLES ================= */
+ul, ol {
+    padding-left: 20px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #004d4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .section {
+        padding: 35px 15px;
+    }
+}

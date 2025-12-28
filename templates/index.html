@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Air Quality (PM2.5) Prediction Using Machine Learning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+    <h1>Air Quality (PM2.5) Prediction Using Machine Learning</h1>
+    <p class="subtitle">
+        Predicting air pollution levels using weather and geographical data
+    </p>
+    <p class="description">
+        Accurate prediction of PM2.5 helps in reducing health risks
+        and improving environmental planning.
+    </p>
+</section>
+
+<!-- ================= OBJECTIVE ================= -->
+<section class="section">
+    <h2>Objective & Problem Statement</h2>
+    <p>
+        PM2.5 refers to fine particulate matter with a diameter less than
+        2.5 micrometers. These particles can enter deep into the lungs and
+        cause serious respiratory and cardiovascular diseases.
+    </p>
+    <p>
+        The objective of this project is to predict PM2.5 concentration
+        using machine learning techniques and understand the complete
+        end-to-end machine learning workflow.
+    </p>
+</section>
+<!-- ================= PREDICTION FORM ================= -->
+<section class="section">
+    <h2>PM2.5 Prediction</h2>
+
+    <div class="form-group">
+        <input type="number" id="temp" placeholder="Temperature (°C)">
+        <input type="number" id="humidity" placeholder="Humidity (%)">
+        <input type="number" id="wind" placeholder="Wind Speed (m/s)">
+        <input type="number" id="pressure" placeholder="Pressure (hPa)">
+        <input type="number" id="cloud" placeholder="Cloud Cover (%)">
+        <input type="number" id="lat" placeholder="Latitude">
+        <input type="number" id="lon" placeholder="Longitude">
+    </div>
+
+    <button onclick="predictPM25()">Predict PM2.5</button>
+
+    <h3 id="result"></h3>
+</section>
+
+
+<!-- ================= DATASET ================= -->
+<section class="section light">
+    <h2>Dataset & Features</h2>
+    <p><strong>Target Variable:</strong> PM2.5 (Continuous numerical value)</p>
+
+    <div class="features">
+        <div class="card">Temperature</div>
+        <div class="card">Humidity</div>
+        <div class="card">Wind Speed</div>
+        <div class="card">Pressure</div>
+        <div class="card">Cloud Cover</div>
+        <div class="card">Latitude</div>
+        <div class="card">Longitude</div>
+    </div>
+</section>
+
+<!-- ================= METHODOLOGY ================= -->
+<section class="section">
+    <h2>Methodology (Machine Learning Workflow)</h2>
+    <ol>
+        <li><strong>Data Understanding:</strong> Loading dataset and checking missing values</li>
+        <li><strong>Data Preprocessing:</strong> Handling missing values and outliers</li>
+        <li><strong>Exploratory Data Analysis (EDA):</strong> Visualizing feature relationships</li>
+        <li><strong>Model Building:</strong> Train-test split and regression model training</li>
+        <li><strong>Model Evaluation:</strong> Evaluating model using MAE and RMSE</li>
+    </ol>
+</section>
+
+<!-- ================= RESULTS ================= -->
+<section class="section light">
+    <h2>Results & Evaluation</h2>
+    <p>
+        The model performance is evaluated using the following metrics:
+    </p>
+    <ul>
+        <li><strong>MAE (Mean Absolute Error):</strong> Measures average prediction error</li>
+        <li><strong>RMSE (Root Mean Squared Error):</strong> Penalizes larger errors</li>
+    </ul>
+
+    <div class="placeholder">EDA Visualization Placeholder</div>
+    <div class="placeholder">Actual vs Predicted Graph Placeholder</div>
+</section>
+
+<!-- ================= INSIGHTS ================= -->
+<section class="section">
+    <h2>Insights & Conclusion</h2>
+    <p>
+        Environmental factors such as humidity, wind speed, and atmospheric
+        pressure have a strong influence on PM2.5 concentration.
+    </p>
+    <p>
+        The machine learning model achieved reasonable prediction accuracy
+        and provided valuable insights into air pollution patterns.
+    </p>
+    <p>
+        This project enhanced understanding of real-world data processing,
+        machine learning modeling, and evaluation techniques.
+    </p>
+</section>
+
+<!-- ================= DELIVERABLES ================= -->
+<section class="section light">
+    <h2>Project Deliverables</h2>
+    <ul>
+        <li>Python Notebook (.ipynb)</li>
+        <li>Well-commented Machine Learning Code</li>
+        <li>Project Report / README</li>
+    </ul>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>Mini Project – Machine Learning</p>
+    <p>Student Academic Project</p>
+</footer>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+</body>
+</html>
